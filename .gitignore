@@ -22,3 +22,7 @@ dist/
 # Development artifacts
 .pytest_cache/
 .coverage
+
+# Python virtual environments
+.venv/
+backend/.venv/
