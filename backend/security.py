@@ -8,7 +8,9 @@ from database import get_db
 import models
 import schemas
 
-SECRET_KEY = "D58nrjKhXP4uM5vnm3rGJq6pxgOZ3xEnhZTpRbY9Bxw"
+from config import JWT_SECRET_KEY
+
+SECRET_KEY = JWT_SECRET_KEY
 ALGORITHM = "HS256"
 ACCESS_TOKEN_EXPIRE_MINUTES = 30
 

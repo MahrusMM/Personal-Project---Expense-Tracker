@@ -15,3 +15,14 @@ dist/
 
 # VS Code
 .vscode/
+# Environment-specific secrets
+.env.*
+!.env.example
+
+# Development artifacts
+.pytest_cache/
+.coverage
+
+# Python virtual environments
+.venv/
+backend/.venv/
